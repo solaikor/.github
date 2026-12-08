@@ -32,7 +32,7 @@ Every declarative clause ends with one of **five obligatory evidential particles
 
 ### Hear Solaikor Live
 
-- **Debut Music Video:** [Soraivel · Claudia — CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s) *(turn on **CC → Lojban** for Layer 2 captions alongside the on-screen Layer 1 HUD)*
+- **Debut Music Video:** [Soraivel · Claudia · CLEAR SIGNAL](https://www.youtube.com/watch?v=1DcMKz2eE-s) *(turn on **CC → Lojban** for Layer 2 captions alongside the on-screen Layer 1 HUD)*
 - **YouTube Channel:** [@soraivel](https://www.youtube.com/@soraivel)
 
-*Nas vel rev ku — "See you around."*
+*Nas vel rev ku · "See you around."*
