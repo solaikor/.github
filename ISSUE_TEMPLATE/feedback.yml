@@ -1,0 +1,11 @@
+name: Community Feedback, Covers & Ideas
+description: Share a question, community tool, cover, or idea for future Solaikor appendices
+labels: ["community"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message or project
+      placeholder: Tell us what you're building, asking, or suggesting!
+    validations:
+      required: true

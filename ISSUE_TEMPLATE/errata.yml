@@ -1,0 +1,30 @@
+name: Field Guide / Lyrics Errata
+description: Report a typo, formatting glitch, or factual correction in the EN/PT-BR Field Guide or song cues
+labels: ["errata"]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition / File
+      options:
+        - "SOLAIKOR Field Guide v1.0 (EN)"
+        - "SOLAIKOR Guia de Campo v1.0 (PT-BR)"
+        - "1-Page Cheat Sheet (EN / PT-BR)"
+        - "CLEAR SIGNAL Lyrics / cues.json"
+        - "solaikor-lexicon-v1.0.json"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page number, section, or word
+      placeholder: "e.g. Page 28, Cue 08, or word 'solaikor'"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be fixed?
+      placeholder: Describe the issue and suggested correction.
+    validations:
+      required: true
